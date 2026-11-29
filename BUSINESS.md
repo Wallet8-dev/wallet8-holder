@@ -42,7 +42,7 @@ It exists for four business reasons:
 | 7 | Presentation delivery | Delivers the approved presentation over `direct_post`, the encrypted form, or the DC API channel |
 | 8 | Presentation history | Records every verification event: which verifier, which claims, when |
 | 9 | Status sync | Walks the Token Status List so a revoked credential stops matching requests |
-| 10 | Admin surfaces | RFW pages for the vault browser, device keys, and presentation history |
+| 10 | Admin surfaces | SDUI pages for the vault browser, device keys, and presentation history |
 
 **What the service does NOT own (business boundary):**
 

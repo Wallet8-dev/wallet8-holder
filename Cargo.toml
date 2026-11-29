@@ -21,7 +21,7 @@ path = "src/lib.rs"
 
 [dependencies]
 # Platform SDK pin (RS 2.3) - the only cross-repo platform dependency.
-sentin8 = { git = "https://github.com/Sentin8/sentin8-sdk", tag = "sdk-v1.1.2" }
+sentin8 = { git = "https://github.com/Sentin8/sentin8-sdk", tag = "sdk-v1.1.5" }
 # wallet8 namespace facade pin - the wallet clients + contracts
 # (the dev-tree [patch] below overrides this with the local SDK
 # workspace until the wallet8-v1.0.1 tag ships).

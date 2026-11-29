@@ -20,7 +20,7 @@ graph TD
 The `sentin8-shell` boot: registration flag, PQ provider, config,
 the capped pool, state binding, OpenAPI merge, middleware, the PQ-TLS
 listener. The service supplies registration (the admin scopes, the
-RFW pages, the pg roles, the m2m grants), the state (pool + env + the
+SDUI pages, the pg roles, the m2m grants), the state (pool + env + the
 vault's data key), and the routes.
 
 ## 3. Data Model

@@ -76,7 +76,7 @@ const ADMIN_SCOPES: &[AdminScope] = &[
     },
 ];
 
-/// The RFW admin pages (the vault browser, the device keys, the
+/// The SDUI admin pages (the vault browser, the device keys, the
 /// presentation history). Icons are Material Icons code points.
 const ADMIN_UI_PAGES: &[AdminUiPage] = &[
     AdminUiPage {

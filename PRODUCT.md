@@ -27,7 +27,7 @@ the issuance/presentation orchestration that the app drives.
 The service boots on the platform shell: registration, post-quantum
 provider, config, the capped connection pool, state binding, the OpenAPI
 merge, middleware, and the PQ-TLS listener. It supplies its registration
-(admin scopes, RFW pages, PostgreSQL roles, M2M grants), its state (pool,
+(admin scopes, SDUI pages, PostgreSQL roles, M2M grants), its state (pool,
 environment, and the vault's data key), and its routes.
 
 ```mermaid
