@@ -75,7 +75,7 @@ finding is re-examined against the text.
 See the vertical DESIGN.md §4. Every handler: the RLS context set +
 the query on ONE transaction.
 
-## 4a. The conformance-certification orchestration (WALCERT-1)
+## 4a. The conformance-certification orchestration
 
 The OIDF wallet campaign (`oid4vci-1_0-wallet-test-plan`) certifies
 THIS service as the system-under-test: the suite plays the MOCK
